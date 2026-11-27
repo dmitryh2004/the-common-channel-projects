@@ -1,0 +1,128 @@
+<html data-bs-theme="dark">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/common.css" rel="stylesheet" type="text/css">
+        <link href="css/carousels.css" rel="stylesheet" type="text/css">
+        <link rel="icon" type="image/png" href="img/channel-icon.png">
+        <meta charset="utf8">
+        <title>The common EMUlator - The common channel</title>
+    </head>
+    <body>
+        <header>
+            <h2>The common channel - The common EMUlator</h2>
+            <div id="back">
+                <a href="index.html" class="btn btn-secondary">На главную</a>
+            </div>
+        </header>
+        <main>
+            <div class="container">
+                <ul class="list-group">
+                    <li class="list-group-item"> <!-- название игры, картинка, краткое описание -->
+                        <h4 class="text-center">The common EMUlator</h4>
+                        <img src="img/the-common-emulator-preview.png" class="preview-image float-right" onerror="this.onerror=null; this.src='img/placeholder-image.png';" alt="...">
+                        <p>
+                            Эмулятор процессора? Как он здесь вообще оказался?
+                        </p>
+                    </li>
+                    <li class="list-group-item"> <!-- более подробное описание игры -->
+                        <h4>Описание</h4>
+                        <p>
+                            Данный проект представляет собой эмулятор учебной вычислительной машины, построенной только на АЛУ, ОЗУ, регистрах OUT, IR, MAR, MDR, AC, PC и флагах CF, ZF и SF, и разработан в рамках получения автомата по одному из предметов.
+                        </p>
+                        <p>
+                            Эмулируемая учебная ВМ имеет Гарвардскую одноадресную архитектуру, что подразумевает раздельное хранение кода и команд и наличие одного адреса в машинных кодах программ. Длина машинного слова составляет 32 бита, из которых 16 отведено под адрес. ВМ оснащена процессором с настраиваемой тактовой частотой от 1 до 60 Гц, а также ОЗУ с 65 536 ячейками, по 4 байта каждая (итого 256 КБ оперативной памяти). 
+                        </p>
+                        <p>
+                            Возможности эмулятора:
+                            <ul>
+                                <li>Два режима работы процессора - последовательное выполнение всей программы целиком или ее пошаговый разбор;</li>
+                                <li>Возможность написания ассемблерного кода прямо в эмуляторе;</li>
+                                <li>Отображение изменения состояния ОЗУ, регистров и флагов в реальном времени;</li>
+                                <li>Отображение сведений о текущей исполняемой команде;</li>
+                                <li>Панель ОЗУ с возможностью редактирования ячеек;</li>
+                                <li>Панель логов работы эмулятора;</li>
+                                <li>8 вариантов музыкального сопровождения - программировать на ассемблере под такое это что-то с чем-то.</li>
+                            </ul>
+                        </p>
+                        <p>
+                            Но главная фишка эмулятора в том, что он является пассивно-агрессивным: каждый запуск программы он будет сопровождать выражающими выгорание сообщениями в логах, а если ему что-то не понравится в написанном вами ассемблере, то вы это не просто увидите в логах, но еще и услышите.
+                        </p>
+                    </li>
+                    <li class="list-group-item">
+                        <h4>Скриншоты</h4>
+                        <div id="screenshotCarousel" class="carousel slide carousel-fade">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                <img src="img/the-common-emulator/1.png" class="d-block w-100" alt="..." onerror="this.onerror=null; this.src='img/placeholder-image.png';">
+                                </div>
+                                <div class="carousel-item">
+                                <img src="img/the-common-emulator/2.png" class="d-block w-100" alt="..." onerror="this.onerror=null; this.src='img/placeholder-image.png';">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#screenshotCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Предыдущий</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#screenshotCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Следующий</span>
+                            </button>
+                        </div>
+                    </li>
+                    <li class="list-group-item"> <!-- инструкция по установке -->
+                        <h4>Как запустить</h4>
+                        <ul>
+                            <li>
+                                Через готовый .exe файл:
+                                <ol>
+                                    <li>Перейдите по ссылке ниже</li>
+                                    <li>Скачайте .zip файл</li>
+                                    <li>Распакуйте куда-нибудь</li>
+                                    <li>Запустите .exe файл</li>
+                                    <li>Готово!</li>
+                                </ol>
+                            </li>
+                            <li>
+                                Через гитхаб:
+                                <ol>
+                                    <li>Перейдите по другой ссылке ниже</li>
+                                    <li>Скачайте репозиторий</li>
+                                    <li>Откройте папку с проектом</li>
+                                    <li>Установите SFML 3.1.0 и подключите его к cmake-файлу</li>
+                                    <li>Соберите проект</li>
+                                    <li>Запустите полученный .exe файл</li>
+                                    <li>Готово!</li>
+                                </ol>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="list-group-item"> <!-- ссылки на билды или веб-версии -->
+                        <h4>Ссылки</h4>
+                        <a class="btn btn-primary external" href="https://drive.google.com/drive/folders/1mUR9zboheZOfGTvpSJQ6fKwEYx9pSwMV?usp=sharing">Google drive</a><!-- https://drive.google.com/drive/folders/1mUR9zboheZOfGTvpSJQ6fKwEYx9pSwMV?usp=sharing -->
+                        <a class="btn btn-primary external" href="https://github.com/dmitryh2004/processor-emulator/tree/main">Github</a>
+                    </li>
+                </ul>
+            </div>
+        </main>
+        <footer>
+            <p>The common channel, 2025-2026</p>
+            <div id="channel_link">
+                <img src="img/channel-icon.png">
+                <a href="https://t.me/the_common_channel" class="btn btn-secondary">Ссылка на канал</a>
+            </div>
+        </footer>
+    </body>
+    <!-- Инициализация каруселей -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+const carouselElement = document.querySelector('#screenshotCarousel')
+
+const carousel = new bootstrap.Carousel(carouselElement, {
+  interval: 2000,
+  touch: false
+})
+    </script>
+</html>
